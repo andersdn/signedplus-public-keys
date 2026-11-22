@@ -4,12 +4,12 @@
   "publicKey": {
     "kty": "EC",
     "key_ops": [
-      "verify"
+      "sign"
     ],
     "ext": true,
     "crv": "P-256",
     "x": "3Mpv0EmWOaM87JVH_Uk_POUXj07ew8ga3G4xsLCNc58",
     "y": "XDHbegusDDI-reSR3eLgGKv-vhSU8QsqcOgnMcVB7Pk"
   },
-  "createdAt": "2026-11-15T00:05:20.487Z"
+  "createdAt": "2026-11-22T00:05:16.715Z"
 }
