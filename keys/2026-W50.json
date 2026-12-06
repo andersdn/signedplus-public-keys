@@ -1,0 +1,15 @@
+{
+  "keyId": "2026-W50",
+  "algorithm": "ECDSA P-256",
+  "publicKey": {
+    "kty": "EC",
+    "key_ops": [
+      "verify"
+    ],
+    "ext": true,
+    "crv": "P-256",
+    "x": "2xxu2QJ6Zrr-0IuNjvwUHKPhHZPnIXBhf4J8EjQoH6M",
+    "y": "mUu2ciX8CtFeqZM1tncgfGtY0FeA7F98XYoe2SV2HYk"
+  },
+  "createdAt": "2026-12-06T00:05:18.625Z"
+}
